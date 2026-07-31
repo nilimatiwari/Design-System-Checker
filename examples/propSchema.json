@@ -1,0 +1,5 @@
+{
+  "Button": ["variant", "size", "disabled", "onClick", "children"],
+  "Card": ["padding", "shadow", "children"],
+  "Toast": ["variant", "duration", "onDismiss", "children"]
+}
