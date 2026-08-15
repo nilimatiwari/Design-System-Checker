@@ -122,6 +122,48 @@ a.secondary {
   }
 }
 
+.results {
+  margin-top: 32px;
+  width: 100%;
+}
+
+.emptyState {
+  color: var(--text-secondary);
+  font-size: 16px;
+}
+
+.componentSection {
+  margin-bottom: 32px;
+}
+
+.componentSection:last-child {
+  margin-bottom: 0;
+}
+
+.componentHeader {
+  margin: 0 0 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--text-primary);
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.findingsList {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.findingItem {
+  font-size: 14px;
+  line-height: 1.5;
+  color: var(--text-secondary);
+}
+
 @media (prefers-color-scheme: dark) {
   .logo {
     filter: invert();
